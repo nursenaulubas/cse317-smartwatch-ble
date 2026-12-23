@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE configuration
+.idea/
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Windows system files
+Thumbs.db
+Desktop.ini
